@@ -1,0 +1,7 @@
+bin/
+obj/
+Resultados/
+biblioteca.json
+.vs/
+GUIA_PROYECTO_FINAL.md
+HISTORIAS_JIRA.md
